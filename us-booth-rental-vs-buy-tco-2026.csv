@@ -1,0 +1,7 @@
+shows_count,decorator_rental_per_show_usd,crate_drayage_per_show_usd,total_rental_cost_usd,owned_kit_sku,owned_kit_cost_net_usd,rebrand_skins_usd,total_owned_cost_usd,net_savings_usd,savings_pct
+1,4200,850,5050,BB-KIT-1010A,1325,0,1325,3725,73.8
+2,4200,850,10100,BB-KIT-1010A,1325,0,1325,8775,86.9
+3,4200,850,15150,BB-KIT-1010A,1325,149,1474,13676,90.3
+4,4200,850,20200,BB-KIT-1010A,1325,149,1474,18726,92.7
+6,4200,850,30300,BB-KIT-1010A,1325,298,1623,28677,94.6
+10,4200,850,50500,BB-KIT-1010A,1325,447,1772,48728,96.5

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you cite these 2026 U.S. trade show display, fire-code, or rent-vs-buy TCO benchmarks, please cite this dataset."
+title: "Open U.S. Trade Show Display, Canopy, NFPA 701 Fire-Code & Booth TCO Benchmarks (2026)"
+version: "2.0.0"
+date-released: "2026-11-28"
+license: "CC0-1.0"
+url: "https://github.com/farhanmunshi-ops/open-tradeshow-display-benchmarks-2026"
+authors:
+  - name: "Banner & Booth Prepress & Exhibit Engineering"
+    website: "https://bannerandbooth.com"
+keywords:
+  - trade-show-displays
+  - nfpa-701
+  - cpai-84
+  - convention-exhibits
+  - custom-canopy-tents
+  - booth-tco

@@ -1,0 +1,29 @@
+{
+  "name": "open-tradeshow-display-benchmarks-2026",
+  "title": "Open U.S. Trade Show Display, Canopy & NFPA 701 Fire-Code Benchmarks (2026)",
+  "version": "2.0.0",
+  "license": "CC0-1.0",
+  "homepage": "https://bannerandbooth.com",
+  "resources": [
+    {
+      "name": "us-tradeshow-displays-nfpa701-2026",
+      "path": "us-tradeshow-displays-nfpa701-2026.csv",
+      "format": "csv"
+    },
+    {
+      "name": "us-convention-center-fire-codes-2026",
+      "path": "us-convention-center-fire-codes-2026.csv",
+      "format": "csv"
+    },
+    {
+      "name": "us-booth-rental-vs-buy-tco-2026",
+      "path": "us-booth-rental-vs-buy-tco-2026.csv",
+      "format": "csv"
+    },
+    {
+      "name": "us-display-vendor-spec-crosswalk-2026",
+      "path": "us-display-vendor-spec-crosswalk-2026.csv",
+      "format": "csv"
+    }
+  ]
+}
