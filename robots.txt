@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://farhanmunshi-ops.github.io/open-tradeshow-display-benchmarks-2026/sitemap.xml
