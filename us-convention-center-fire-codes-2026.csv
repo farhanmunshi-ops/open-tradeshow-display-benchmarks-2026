@@ -1,0 +1,9 @@
+venue,city,indoor_textile_code,outdoor_canopy_code,inline_max_height_ft,nearest_us_print_hub,typical_ups_ground_days
+Las Vegas Convention Center (LVCC),"Las Vegas, NV",NFPA 701 Test Method 1,CPAI-84 + NFPA 701,8 ft,"Pomona, CA",1-2
+Jacob K. Javits Convention Center,"New York, NY",NFPA 701 / FDNY C-15,CPAI-84 + NFPA 701,8 ft,"Philadelphia, PA",1
+McCormick Place,"Chicago, IL",NFPA 701 Test Method 1,CPAI-84 + NFPA 701,8 ft,"Dallas, TX / PA",2
+Orange County Convention Center (OCCC),"Orlando, FL",NFPA 701 Test Method 1,CPAI-84 + NFPA 701,8 ft,"Dallas, TX",2-3
+Moscone Center,"San Francisco, CA",NFPA 701 / CA Title 19,CPAI-84 + NFPA 701,8 ft,"Pomona, CA",1-2
+Georgia World Congress Center,"Atlanta, GA",NFPA 701 Test Method 1,CPAI-84 + NFPA 701,8 ft,"Dallas, TX / PA",2
+Kay Bailey Hutchison Convention Center,"Dallas, TX",NFPA 701 Test Method 1,CPAI-84 + NFPA 701,8 ft,"Dallas, TX",1
+Miami Beach Convention Center,"Miami Beach, FL",NFPA 701 Test Method 1,CPAI-84 + NFPA 701,8 ft,"Dallas, TX",2-3
